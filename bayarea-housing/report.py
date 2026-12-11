@@ -70,6 +70,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <li><b>Sequence:</b> rent in SF for 12–24 months while your RSUs build a vesting history. Lenders often won't count RSU income until there's about 2 years of it, so today you qualify on base pay. Meanwhile, watch whether the SF/East Bay gap keeps widening.</li>
 </ul></div>
 
+{open(f"{OUT}/household_section.html").read() if __import__("os").path.exists(f"{OUT}/household_section.html") else ""}
 <h2>1. The AI-boom signal in the data</h2>
 <p>Zillow's rent index, using the median ZIP in each region and indexed to Jan 2022 = 100, was nearly flat across the Bay until 2025, then split. As of {last_m}, SF is at <b>{sl['San Francisco']:.0f}</b>, the Peninsula & South Bay at {sl['Peninsula & South Bay']:.0f}, and the East Bay & Marin at {sl['East Bay & Marin']:.0f}.</p>
 <div>{legend}</div>
